@@ -17,7 +17,12 @@
 - [منشور شرکت](01-governance/company-charter.md)
 - [دفتر تصمیم‌های شرکت](01-governance/decision-log.md)
 - [معماری مخازن و مرزبندی اسناد](01-governance/repository-architecture.md)
+- [چارچوب کشف و ارزیابی فرصت‌های کسب‌وکار](01-governance/opportunity-discovery.md)
 - [آرشیو توافقات همکاری](03-collaboration/conversation-archive.md)
+
+## مدل کشف فرصت
+
+Company فرصت‌های کسب‌وکار را از دو مسیر موازی شناسایی می‌کند: **Global Product Discovery** (تحلیل محصولات موفق جهانی و طراحی راهکار مستقل و بومی) و **Local Problem Discovery** (کشف مسائل و نیازهای حل‌نشده بازار ایران). هر دو مسیر از چارچوب ارزیابی اقتصادی و اعتبارسنجی مشترک عبور می‌کنند. جزئیات در [چارچوب کشف فرصت](01-governance/opportunity-discovery.md) آمده است.
 
 ## سبد محصولات
 
