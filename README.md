@@ -21,10 +21,13 @@
 
 ## سبد محصولات
 
-- [Investment — مخزن مستقل محصول](https://github.com/mtaghipourpars-dotcom/Investment)
+- [Investment_02 — همراه هوشمند سرمایه‌گذار مستقل (مخزن فعال محصول)](https://github.com/mtaghipourpars-dotcom/Investment_02)
+- [Investment — مخزن قبلی و مرجع فنی/تاریخی](https://github.com/mtaghipourpars-dotcom/Investment)
+
+**قاعده از 2026-12-25:** تمام تصمیم‌ها، برنامه‌ها، مستندات و تغییرات محصولی Investment در مخزن Investment_02 ثبت می‌شوند. مخزن قبلی Investment فقط مرجع تاریخی و فنی است و تا تصمیم صریح جدید، محل توسعه فعال محصول نیست.
 
 ## اصول نگهداری
-- تصمیم‌های قطعی و توافق‌های شرکت در `01-governance/decision-log.md` ثبت می‌شوند.
+- تصمیم‌های قطعی و توافق‌های شرکت در 01-governance/decision-log.md ثبت می‌شوند.
 - اسناد باید وضعیت خود را مشخص کنند: Draft، Proposed، Approved، Superseded یا Archived.
 - واقعیت، فرضیه، پیشنهاد و تصمیم مصوب نباید با هم مخلوط شوند.
 - رویه‌ای که یک بار با موفقیت اجرا شد، باید به Playbook قابل‌استفاده مجدد تبدیل شود.
